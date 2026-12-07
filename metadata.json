@@ -1,0 +1,6 @@
+{
+  "name": "Ibrahim Qureshi Medical",
+  "description": "Complete Pharmacy POS, Medicine Inventory, Batch & Expiry Management, Customer Credit Ledger, and Sales & Profit Reporting app for Ibrahim Qureshi Medical.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

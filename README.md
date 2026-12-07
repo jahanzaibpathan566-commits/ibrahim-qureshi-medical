@@ -1,49 +1,22 @@
-IBRAHIM QURESHI MEDICAL
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A Smart Android Pharmacy POS & Inventory Management System.
+# Run and deploy your AI Studio app
 
-Project Information
+This contains everything you need to run your app locally.
 
-- App Name: Ibrahim Qureshi Medical
-- Store Owner: Ibrahim Qureshi
-- Developer: Jahanzaib Wazir
-- Platform: Android
-- Version: 1.0
+View your app in AI Studio: https://ai.studio/apps/280f761c-c3de-4b53-a50a-279dc5260f96
 
-Features
+## Run Locally
 
-- Smart Camera Barcode & QR Scanner
-- Medicine Inventory Management
-- Batch & Expiry Tracking
-- FEFO Stock Management
-- Point of Sale (POS)
-- Purchase & Supplier Management
-- Customer Credit Ledger
-- PDF Invoice Generation
-- CSV & PDF Reports
-- Automated Local Backups
-- Daily Business Reports
-- Urdu & English Interface
-- Offline-First Architecture
-- Secure Owner PIN
+**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
 
-Technology
 
-- Kotlin
-- Jetpack Compose
-- Room Database
-- CameraX
-- Google ML Kit
-- WorkManager
-
-Developer Credit
-
-Designed & Developed by Jahanzaib Wazir
-
-Store Ownership
-
-Ibrahim Qureshi
-
-Project Status
-
-Debug build reported successful. Physical-device camera testing and signed release preparation remain pending.
+1. Open Android Studio
+2. Select **Open** and choose the directory containing this project
+3. Allow Android Studio to fix any incompatibilities as it imports the project.
+4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
+5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
+6. Run the app on an emulator or physical device
+7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
